@@ -78,3 +78,5 @@
 สร้าง HTML และ EPUB ในโฟลเดอร์ชั่วคราวได้ครบ 100 บท ส่วนหน้า 2 ส่วนท้าย 2 และเชิงอรรถ 362 รายการ EPUBCheck 5.1.0 ตามกฎ EPUB 3.3 ให้รหัสออก 0 และผล 0 fatal, 0 error, 0 warning, 0 info
 
 เพิ่มเติม (Claude 2026-11-25): ผู้ใช้กำหนดเวอร์ชันเผยแพร่ 1.0 เพิ่ม `version` ใน book/metadata.json หน้าลิขสิทธิ์ HTML/EPUB แสดง “เวอร์ชัน 1.0” และ OPF มี `<meta property="schema:version">1.0</meta>` (คำนำหน้า `schema` สงวนไว้ใน EPUB 3) EPUBCheck 5.1.0: 0 fatal, 0 error, 0 warning, 0 info; เผยแพร่เป็น GitHub release `v1.0`
+
+เวอร์ชัน 1.1 (Claude 2026-12-03): ผู้ใช้สั่งเผยแพร่หลังปิด X060/X061 และแก้ 楮白槍 005 เปลี่ยน `version` ใน book/metadata.json เป็น 1.1 สร้างใหม่ได้ครบ 100 บท ส่วนหน้า 2 ส่วนท้าย 2 เชิงอรรถ 363 EPUBCheck 5.1.0 ไม่มีข้อผิดหรือคำเตือน
